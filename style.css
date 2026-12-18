@@ -1,0 +1,241 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #080303;
+    color: white;
+}
+
+header {
+    padding: 25px 8%;
+    text-align: center;
+    background: #120505;
+    border-bottom: 1px solid #3d1010;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 5px;
+}
+
+header h1 span,
+.hero h2 span {
+    color: #b51f2b;
+}
+
+header p {
+    color: #999;
+    font-size: 12px;
+    margin: 8px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e05252;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #390909, #080303 70%);
+}
+
+.tag {
+    color: #d65b5b;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.hero h2 {
+    font-size: clamp(28px, 5vw, 50px);
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.btn {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #8f101c;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #600810;
+}
+
+.members {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.members h2,
+.about h2 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    color: #888;
+    margin: 10px 0 40px;
+}
+
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #160909;
+    padding: 20px;
+    border: 1px solid #3d1515;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a51c2b;
+    box-shadow: 0 10px 30px #a51c2b33;
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #291010;
+}
+
+.card h3 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #999;
+    font-size: 12px;
+    margin: 5px 0 15px;
+}
+
+.card button {
+    background: transparent;
+    border: 1px solid #a51c2b;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #8f101c;
+}
+
+.about {
+    background: #120606;
+    padding: 70px 15%;
+    text-align: center;
+}
+
+.about p {
+    color: #aaa;
+    margin: 20px 0;
+    line-height: 2;
+}
+
+.about h3 {
+    color: #d65b5b;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 12px;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000c;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+.popup-content {
+    background: #180707;
+    border: 1px solid #a51c2b;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+}
+
+.popup-content h2 {
+    color: #d65b5b;
+    margin-bottom: 20px;
+}
+
+.popup-content p {
+    margin: 12px 0;
+    color: #ccc;
+    font-size: 14px;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media(max-width: 600px) {
+    nav a {
+        margin: 0 7px;
+        font-size: 11px;
+    }
+
+    .members {
+        padding: 50px 6%;
+    }
+}

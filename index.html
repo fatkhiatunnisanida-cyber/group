@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strongstress | Our Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>STRONG<span>STRESS</span></h1>
+        <p>Different Personalities, One Beautiful Story.</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#members">Members</a>
+            <a href="#about">About Us</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p class="tag">WELCOME TO OUR WORLD</p>
+        <h2>MEET THE <span>STRONGSTRESS</span></h2>
+        <p>
+            Nine girls, nine personalities, one unforgettable friendship.
+        </p>
+        <a href="#members" class="btn">Explore Members ↓</a>
+    </section>
+
+    <section class="members" id="members">
+        <h2>OUR MEMBERS</h2>
+        <p class="subtitle">Get to know us better!</p>
+
+        <div class="member-container">
+
+            <div class="card">
+                <img src="khiaa.jpeg" alt="Khiaa">
+                <h3>Khiaa</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Khiaa')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="wafiq.jpeg" alt="Wafiq">
+                <h3>Wafiq</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Wafiq')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="kiara.jpeg" alt="Kiara">
+                <h3>Kiara</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Kiara')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="safina.jpeg" alt="Safina">
+                <h3>Safina</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Safina')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="elena.jpeg" alt="Elena">
+                <h3>Elena</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Elena')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="chintya.jpeg" alt="Chintya">
+                <h3>Chintya</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Chintya')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="lya.jpeg" alt="Lya">
+                <h3>Lya</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Lya')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="dinda.jpeg" alt="Dinda">
+                <h3>Dinda</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Dinda')">View Biodata</button>
+            </div>
+
+            <div class="card">
+                <img src="rahma.jpeg" alt="Rahma">
+                <h3>Rahma</h3>
+                <p>Strongstress Member</p>
+                <button onclick="showBio('Rahma')">View Biodata</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>ABOUT STRONGSTRESS</h2>
+        <p>
+            Strongstress is not just a group, but a place
+            where friendship, laughter, memories, and
+            unforgettable stories come together.
+        </p>
+        <h3>9 MEMBERS • 1 STORY • FOREVER MEMORIES</h3>
+    </section>
+
+    <footer>
+        <p>© 2026 STRONGSTRESS | Made with ♡</p>
+    </footer>
+
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closeBio()">&times;</span>
+            <h2 id="bioName"></h2>
+            <div id="bioDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
